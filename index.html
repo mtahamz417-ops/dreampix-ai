@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DreamPix AI | ساخت تصویر</title><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header><a class="brand" href="/">DreamPix AI ✦</a><button id="lang">English</button></header>
+<main>
+  <p class="eyebrow">استودیوی خلاقیت هوشمند</p>
+  <h1>تصویرهایی که در ذهنته، خلق کن.</h1>
+  <p class="intro">ایده‌ات را بنویس، سبک و اندازه را انتخاب کن و تصویر بساز.</p>
+  <section class="panel">
+    <h2>چه چیزی بسازیم؟</h2>
+    <label for="prompt">توضیح تصویر</label>
+    <textarea id="prompt" rows="4" placeholder="مثلاً: منظره‌ی کوهستانی در غروب، نور سینمایی و جزئیات واقعی"></textarea>
+    <div class="controls">
+      <label>سبک تصویر
+        <select id="style"><option value="">واقع‌گرایانه</option><option value="cinematic">سینمایی</option><option value="digital art">هنر دیجیتال</option><option value="anime">انیمه</option><option value="watercolor">آبرنگ</option><option value="3D render">سه‌بعدی</option></select>
+      </label>
+      <label>ابعاد تصویر
+        <select id="ratio"><option value="1:1">مربع 1:1</option><option value="16:9">افقی 16:9</option><option value="9:16">عمودی 9:16</option></select>
+      </label>
+    </div>
+    <button id="generate" class="primary">✦ ساخت تصویر</button>
+    <p id="status" role="status"></p>
+    <div id="result"></div>
+  </section>
+  <p class="note">برای تولید تصویر، این سایت به سرویس Replicate متصل می‌شود. هزینه‌ی تولید طبق تعرفه‌ی سرویس است و محتوای ارسالی باید تابع قوانین سرویس باشد.</p>
+</main>
+<script src="/app.js"></script>
+</body></html>
